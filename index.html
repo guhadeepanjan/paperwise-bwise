@@ -1,0 +1,1240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="https://bwiseoverseas.com/assets/images/brand/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="https://bwiseoverseas.com/assets/images/brand/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="https://bwiseoverseas.com/assets/images/brand/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="https://bwiseoverseas.com/assets/images/brand/apple-touch-icon.png" />
+    <title>PaperWise — IBDP Practice Questions, Marked Like an Examiner | BWise Overseas</title>
+    <meta name="description" content="PaperWise is a free BWise Overseas tool for IB Diploma students: original questions written to the IB syllabus for Maths AA HL, Physics HL, English A HL, Economics SL, Computer Science SL and French B SL — with point-by-point marking against a model markscheme." />
+    <link rel="canonical" href="https://paperwise.bwiseoverseas.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="BWise Overseas" />
+    <meta property="og:title" content="PaperWise | BWise Overseas" />
+    <meta property="og:url" content="https://paperwise.bwiseoverseas.com/" />
+    <meta property="og:description" content="A free BWise Overseas tool: original IBDP practice questions with examiner-style marking. Free, no sign-up, nothing stored." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="PaperWise | BWise Overseas" />
+    <meta name="twitter:description" content="A free BWise Overseas tool: original IBDP practice questions with examiner-style marking. Free, no sign-up, nothing stored." />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "PaperWise",
+      "url": "https://paperwise.bwiseoverseas.com/",
+      "provider": { "@type": "Organization", "name": "BWise Overseas", "url": "https://bwiseoverseas.com/" },
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Any",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Original IB Diploma practice questions for six subjects, with point-by-point marking against model markschemes."
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Are these real IB past-paper questions?", "acceptedAnswer": { "@type": "Answer", "text": "No. Questions are original, written to the IB syllabus — not past-paper questions. They follow the same topics, command terms, paper formats and mark allocations as the real papers." } },
+        { "@type": "Question", "name": "Who marks my answer?", "acceptedAnswer": { "@type": "Answer", "text": "Marking is by an AI against a model markscheme — not an IB examiner. Treat the score as a guide to what an examiner would look for, point by point." } },
+        { "@type": "Question", "name": "Is PaperWise free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. PaperWise is a free tool from BWise Overseas, with no sign-up. To keep it free and fair for everyone, practice is limited to 25 generated questions and markings a day per visitor." } },
+        { "@type": "Question", "name": "Are my answers stored?", "acceptedAnswer": { "@type": "Answer", "text": "No. This website does not store your questions or answers on any server. The only thing kept is your coverage ticks, and those stay in your own browser on this device." } }
+      ]
+    }
+    </script>
+    <style>
+      :root {
+        --bg: #f7f7f4;
+        --surface: #ffffff;
+        --surface-soft: #f4f6f9;
+        --ink: #15222d;
+        --ink-2: #3f4d59;
+        --muted: #4e5a64;
+        --line: #dde4ea;
+        --accent: #0a2f5c;
+        --accent-deep: #071f3d;
+        --accent-soft: #eef2f7;
+        --violet: #7f6218;
+        --good: #177245;
+        --good-bg: #edf7f1;
+        --bad: #b3261e;
+        --bad-bg: #fdf1f0;
+        --danger: #b3261e;
+        --danger-bg: #fdf1f0;
+        --radius-lg: 26px;
+        --radius-md: 18px;
+        --radius-sm: 12px;
+        --shadow-card: 0 1px 2px rgba(10, 47, 92, 0.05), 0 10px 30px rgba(10, 47, 92, 0.06);
+        --shadow-lift: 0 2px 4px rgba(10, 47, 92, 0.06), 0 18px 44px rgba(10, 47, 92, 0.12);
+        color-scheme: light;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (hover: none) { html { scroll-behavior: auto; } }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        line-height: 1.55;
+      }
+      button, select, input, textarea { font: inherit; }
+      button, [role="button"], select, summary, input:not([type="checkbox"]), textarea { min-height: 2.25rem; }
+      :focus-visible { outline: 3px solid rgba(10, 47, 92, 0.45); outline-offset: 2px; border-radius: 6px; }
+
+      .wrap { max-width: 1020px; margin: 0 auto; padding: 0 20px 72px; }
+
+      header.hero { text-align: center; padding: 34px 16px 8px; }
+      .hero h1 {
+        margin: 0;
+        font-size: clamp(2.1rem, 5.4vw, 3.2rem);
+        font-weight: 750;
+        letter-spacing: -0.022em;
+        line-height: 1.12;
+      }
+      .hero h1 .wise { color: var(--accent); }
+      .hero .sub {
+        margin: 14px auto 0;
+        max-width: 640px;
+        font-size: clamp(1.02rem, 2.4vw, 1.2rem);
+        color: var(--ink-2);
+        line-height: 1.5;
+      }
+      .hero .free-line { margin: 12px 0 0; font-size: 0.9rem; color: var(--muted); }
+
+      section.step {
+        background: var(--surface);
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-card);
+        padding: 28px 28px 30px;
+        margin-top: 22px;
+      }
+      .step-head { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; flex-wrap: wrap; }
+      .step-num {
+        flex: none;
+        width: 30px; height: 30px;
+        border-radius: 50%;
+        background: var(--accent);
+        color: #fff;
+        font-size: 0.92rem;
+        font-weight: 700;
+        display: flex; align-items: center; justify-content: center;
+      }
+      .step-head h2 { margin: 0; font-size: 1.22rem; font-weight: 700; letter-spacing: -0.01em; }
+      .step-head .chosen { margin-left: auto; font-size: 0.88rem; color: var(--muted); text-align: right; }
+      .step-head .chosen strong { color: var(--accent-deep); font-weight: 600; }
+      .step-note { font-size: 0.9rem; color: var(--danger); margin: 10px 2px 0; display: none; }
+      .step-note.show { display: block; }
+      .hint { font-size: 0.9rem; color: var(--muted); margin: 8px 2px 0; }
+
+      /* Subject cards */
+      .subjects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+      .subject-card {
+        appearance: none;
+        text-align: left;
+        background: var(--surface-soft);
+        border: 2px solid var(--line);
+        border-radius: var(--radius-md);
+        padding: 16px 16px 14px;
+        cursor: pointer;
+        transition: border-color 0.15s ease, box-shadow 0.15s ease;
+        display: flex; flex-direction: column; gap: 3px;
+      }
+      .subject-card:hover { border-color: #b6c9de; box-shadow: var(--shadow-card); }
+      .subject-card .sname { font-size: 1.02rem; font-weight: 680; line-height: 1.3; color: var(--ink); }
+      .subject-card .slevel {
+        align-self: flex-start;
+        font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em;
+        color: var(--accent-deep); background: var(--accent-soft);
+        border-radius: 999px; padding: 2px 9px; margin-bottom: 4px;
+      }
+      .subject-card .sdesc { font-size: 0.84rem; color: var(--muted); line-height: 1.4; }
+      .subject-card[aria-pressed="true"] {
+        border-color: var(--accent);
+        box-shadow: 0 0 0 1px var(--accent), var(--shadow-lift);
+        background: #fff;
+      }
+      .subject-card[aria-pressed="true"] .sname { color: var(--accent-deep); }
+
+      /* Topic + paper pickers */
+      .pick-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+      .pick-grid label { display: block; font-size: 0.85rem; font-weight: 650; color: var(--ink-2); margin: 0 0 7px 2px; }
+      select {
+        width: 100%;
+        border: 1.5px solid var(--line);
+        border-radius: 10px;
+        padding: 9px 10px;
+        background: #fff;
+        font-size: 0.95rem;
+        color: var(--ink);
+      }
+      .papers { display: flex; flex-wrap: wrap; gap: 9px; }
+      .paper-pill {
+        appearance: none;
+        border: 1.5px solid var(--line);
+        background: var(--surface-soft);
+        color: var(--ink-2);
+        border-radius: 999px;
+        padding: 8px 16px;
+        font-size: 0.93rem;
+        font-weight: 550;
+        cursor: pointer;
+        transition: all 0.15s ease;
+      }
+      .paper-pill:hover { border-color: #b6c9de; }
+      .paper-pill[aria-pressed="true"] {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #fff;
+        font-weight: 650;
+      }
+      .paper-info {
+        margin-top: 14px;
+        background: var(--accent-soft);
+        border-radius: var(--radius-sm);
+        padding: 11px 15px;
+        font-size: 0.9rem;
+        color: var(--accent-deep);
+        display: none;
+      }
+      .paper-info.show { display: block; }
+
+      /* Buttons */
+      .btn-primary {
+        appearance: none;
+        border: none;
+        background: var(--accent);
+        color: #fff;
+        font-size: 1.02rem;
+        font-weight: 650;
+        border-radius: 999px;
+        padding: 13px 30px;
+        cursor: pointer;
+        transition: background 0.15s ease, transform 0.15s ease;
+      }
+      .btn-primary:hover { background: var(--accent-deep); }
+      .btn-primary:disabled { background: #9db4cc; cursor: wait; }
+      .btn-secondary {
+        appearance: none;
+        border: 1.5px solid var(--accent);
+        background: #fff;
+        color: var(--accent-deep);
+        font-size: 0.95rem;
+        font-weight: 600;
+        border-radius: 999px;
+        padding: 10px 22px;
+        cursor: pointer;
+      }
+      .btn-secondary:hover { background: var(--accent-soft); }
+      .btn-secondary:disabled { border-color: var(--line); color: var(--muted); cursor: not-allowed; background: #fff; }
+      .btn-ghost {
+        appearance: none; border: none; background: none;
+        color: var(--muted); font-size: 0.93rem; font-weight: 550;
+        padding: 10px 14px; cursor: pointer; text-decoration: underline;
+      }
+      .actions-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 16px; }
+
+      /* Question card */
+      .qcard {
+        border: 1.5px solid var(--line);
+        border-radius: var(--radius-md);
+        background: var(--surface-soft);
+        padding: 18px 20px;
+        margin-top: 6px;
+      }
+      .qmeta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+      .chip {
+        font-size: 0.78rem; font-weight: 650;
+        border-radius: 999px; padding: 4px 11px;
+        background: var(--accent-soft); color: var(--accent-deep);
+      }
+      .chip.violet { background: #faf3dc; color: var(--violet); }
+      .md-body { font-size: 1rem; color: var(--ink); }
+      .md-body p { margin: 0 0 10px; }
+      .md-body h3, .md-body h4 { margin: 16px 0 7px; font-size: 1.02rem; }
+      .md-body ul, .md-body ol { margin: 0 0 10px; padding-left: 22px; }
+      .md-body li { margin-bottom: 4px; }
+      .md-body pre {
+        background: #0e1e30; color: #e8eef5;
+        border-radius: 10px; padding: 13px 15px;
+        overflow-x: auto; font-size: 0.88rem; line-height: 1.5;
+      }
+      .md-body code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.92em; }
+      .md-body p code, .md-body li code { background: var(--accent-soft); border-radius: 5px; padding: 1px 5px; }
+
+      /* Timer */
+      .timer-box {
+        display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px;
+        margin-top: 16px;
+        border: 1.5px dashed var(--line);
+        border-radius: var(--radius-sm);
+        padding: 12px 15px;
+      }
+      .timer-display { font-size: 1.5rem; font-weight: 720; font-variant-numeric: tabular-nums; color: var(--accent-deep); min-width: 96px; }
+      .timer-display.over { color: var(--danger); }
+      .timer-box input[type="number"] { width: 76px; border: 1.5px solid var(--line); border-radius: 8px; padding: 6px 8px; }
+      .timer-box .tlabel { font-size: 0.88rem; color: var(--muted); }
+      .btn-small {
+        appearance: none; border: 1.5px solid var(--line); background: #fff;
+        border-radius: 999px; padding: 6px 15px; font-size: 0.88rem; font-weight: 600;
+        color: var(--ink-2); cursor: pointer;
+      }
+      .btn-small:hover { border-color: #b6c9de; }
+
+      /* Answer box */
+      textarea {
+        width: 100%;
+        border: 1.5px solid var(--line);
+        border-radius: var(--radius-sm);
+        padding: 13px 14px;
+        font-size: 1rem;
+        line-height: 1.55;
+        color: var(--ink);
+        background: #fff;
+        resize: vertical;
+        margin-top: 16px;
+      }
+      textarea:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px rgba(10, 47, 92, 0.18); }
+      .char-count { font-size: 0.82rem; color: var(--muted); text-align: right; margin: 6px 2px 0; }
+      .privacy-note {
+        margin-top: 14px;
+        background: #fff8e6;
+        border: 1px solid #f0dfae;
+        color: #6b5510;
+        border-radius: var(--radius-sm);
+        padding: 11px 15px;
+        font-size: 0.9rem;
+      }
+
+      /* Status / errors */
+      .status-box { display: none; border-radius: var(--radius-md); padding: 18px 20px; margin-top: 18px; }
+      .status-box.show { display: block; }
+      .status-box.busy { background: var(--accent-soft); color: var(--accent-deep); }
+      .status-box.error { background: var(--danger-bg); color: var(--bad); }
+      .status-box h3 { margin: 0 0 6px; font-size: 1.05rem; }
+      .status-box p { margin: 0 0 6px; }
+      .status-box .btn-secondary { margin-top: 8px; border-color: currentColor; color: inherit; background: transparent; }
+
+      /* Marking results */
+      .score-banner {
+        display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap;
+        background: var(--accent-soft);
+        border-radius: var(--radius-md);
+        padding: 16px 20px;
+        margin-bottom: 16px;
+      }
+      .score-banner .score { font-size: 2rem; font-weight: 750; color: var(--accent-deep); }
+      .score-banner .of { font-size: 1rem; color: var(--ink-2); }
+      table.points { width: 100%; border-collapse: collapse; font-size: 0.94rem; }
+      table.points th, table.points td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+      table.points th { font-size: 0.8rem; letter-spacing: 0.03em; color: var(--muted); }
+      .verdict { font-weight: 700; white-space: nowrap; }
+      .verdict.got { color: var(--good); }
+      .verdict.missed { color: var(--bad); }
+      tr.got td { background: var(--good-bg); }
+      tr.missed td { background: #fff; }
+      .feedback-box { background: var(--surface-soft); border: 1.5px solid var(--line); border-radius: var(--radius-md); padding: 15px 18px; margin-top: 16px; }
+      .feedback-box h3, .model-box h3 { margin: 0 0 8px; font-size: 1rem; color: var(--accent-deep); }
+      .model-box { margin-top: 18px; }
+      .not-official { font-size: 0.88rem; color: var(--muted); margin-top: 12px; }
+
+      /* Coverage */
+      .coverage-list { list-style: none; margin: 0; padding: 0; }
+      .coverage-list .group-label { font-weight: 700; color: var(--accent-deep); margin: 16px 0 6px; font-size: 0.95rem; }
+      .coverage-list li.item { display: flex; align-items: flex-start; gap: 10px; padding: 6px 4px; border-bottom: 1px solid var(--line); }
+      .coverage-list li.item:last-child { border-bottom: none; }
+      .coverage-list input[type="checkbox"] { width: 19px; height: 19px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+      .coverage-list label { font-size: 0.94rem; cursor: pointer; }
+      .coverage-progress { font-size: 0.95rem; font-weight: 650; color: var(--accent-deep); margin: 4px 0 10px; }
+
+      .how-box p { margin: 0 0 10px; font-size: 0.95rem; color: var(--ink-2); }
+      .how-box p strong { color: var(--ink); }
+      footer.site { text-align: center; color: var(--muted); font-size: 0.86rem; margin-top: 30px; }
+      [hidden] { display: none !important; }
+
+      @media (max-width: 860px) {
+        .subjects { grid-template-columns: repeat(2, 1fr); }
+        .pick-grid { grid-template-columns: 1fr; }
+      }
+      @media (max-width: 560px) {
+        .subjects { grid-template-columns: 1fr; }
+        section.step { padding: 22px 18px 24px; }
+        .wrap { padding: 0 12px 56px; }
+      }
+
+      /* ---------- BWise Overseas site header (shared pattern) ---------- */
+      .header-unit { position: sticky; top: 0; z-index: 50; background: rgba(255, 255, 255, 0.86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+      .header-unit .hwrap { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+      .site-header { background: transparent; color: var(--ink); }
+      .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 10px 0; min-height: 64px; position: relative; }
+      .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; flex: none; color: var(--ink); }
+      .brand img { height: 36px; width: auto; flex-shrink: 0; object-fit: contain; display: block; }
+      .brand-text { display: flex; flex-direction: column; justify-content: center; gap: 2px; min-width: 0; line-height: 1.1; }
+      .brand-name { font-size: 17px; letter-spacing: -0.01em; font-weight: 800; white-space: nowrap; color: var(--ink); line-height: 1.1; }
+      .brand-sub { font-size: 9.5px; letter-spacing: 0.13em; text-transform: uppercase; color: var(--muted); font-weight: 600; white-space: nowrap; line-height: 1.2; }
+      .nav-links { display: flex; gap: 2px; align-items: center; }
+      .nav-links a { text-decoration: none; font-size: 13px; font-weight: 600; color: var(--ink-2); padding: 10px 7px; border-radius: 999px; min-height: 44px; display: inline-flex; align-items: center; white-space: nowrap; }
+      .nav-links a:hover { background: #edf1f5; color: var(--ink); }
+      .nav-links .btn-dark { background: var(--accent); color: #fff; }
+      .nav-links .btn-dark:hover { background: var(--accent-deep); color: #fff; }
+      .nav-toggle { display: none; align-items: center; gap: 6px; padding: 0 14px; min-height: 44px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; flex-shrink: 0; }
+      @media (max-width: 1240px) {
+        .nav-toggle { display: inline-flex; align-items: center; }
+        .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: #fff; border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; padding: 12px 20px 18px; gap: 2px; }
+        .nav-links.open { display: flex; }
+        .nav-links a { justify-content: flex-start; font-size: 14px; padding: 12px; min-height: 44px; }
+      }
+      @media (max-width: 600px) {
+        .brand img { height: 28px; width: auto; }
+        .brand-name { font-size: 16px; }
+        .brand-sub { display: none; }
+      }
+
+      /* ---------- Hero brand line ---------- */
+      .hero .brand-line { margin: 0 0 12px; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
+      .hero .brand-line a { color: var(--accent); text-decoration: none; border-bottom: 2px solid #b08d3e; }
+
+      /* ---------- BWise Overseas footer (shared pattern) ---------- */
+      footer.bwise { background: var(--accent); color: #c9d8ea; padding: 44px 0 48px; }
+      footer.bwise .fwrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+      .foot { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; font-size: 13.5px; color: #b9cde4; }
+      .foot nav { display: flex; gap: 20px; flex-wrap: wrap; }
+      .foot a { text-decoration: none; font-weight: 600; color: #c9d8ea; display: inline-flex; align-items: center; min-height: 36px; }
+      .foot a:hover { color: #fff; }
+      .footer-logo { height: 44px; width: auto; display: block; margin-bottom: 10px; }
+      .social-row { display: flex; gap: 10px; margin-top: 14px; }
+      .social-row a { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.35); color: #e8eef5; text-decoration: none; min-height: 38px; }
+      .social-row a:hover { color: #c9a227; border-color: #c9a227; }
+      .social-row svg { width: 18px; height: 18px; fill: currentColor; }
+    </style>
+  </head>
+  <body>
+    <div class="header-unit"><header class="site-header"><div class="hwrap nav">
+    <a class="brand" href="https://www.bwiseoverseas.com"><img src="https://bwiseoverseas.com/assets/images/brand/bwise-monogram-header.webp" alt="" width="72" height="72"><span class="brand-text"><span class="brand-name">BWISE OVERSEAS</span><span class="brand-sub">Global mobility · Careers · Studies</span></span></a>
+    <button class="nav-toggle" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu"><span aria-hidden="true" class="menu-icon">☰</span><span>Menu</span></button>
+    <nav class="nav-links" id="navLinks" aria-label="Main"><a href="https://bwiseoverseas.com/">Home</a><a href="https://bwiseoverseas.com/about.html">About</a><a href="https://bwiseoverseas.com/how-we-work.html">How we work</a><a href="https://bwiseoverseas.com/research.html">Research</a><a href="https://bwiseoverseas.com/admissions-fact-check.html">Admission Fact Check</a><a href="https://bwiseoverseas.com/pathway-check/">Relocation Assessment</a><a href="https://bwiseoverseas.com/career-compass/">CareerCompass</a><a href="https://bwiseoverseas.com/trust.html">Trust</a><a class="btn-dark" href="https://bwiseoverseas.com/contact.html" style="padding:10px 18px">Write to us</a></nav>
+    </div></header></div>
+
+    <div class="wrap">
+      <header class="hero">
+        <p class="brand-line">A free <a href="https://www.bwiseoverseas.com">BWise Overseas</a> tool for IB Diploma students</p>
+        <h1>Paper<span class="wise">Wise</span></h1>
+        <p class="sub">IB Diploma practice that feels like the real thing: original questions written to the syllabus, then your answer marked point by point against a model markscheme.</p>
+        <p class="free-line">Free to use · No sign-up · Nothing you write is stored on our servers</p>
+      </header>
+
+      <section class="step" aria-labelledby="step1Title">
+        <div class="step-head">
+          <span class="step-num">1</span>
+          <h2 id="step1Title">Choose your subject</h2>
+          <span class="chosen">Selected: <strong id="chosenSubject">—</strong></span>
+        </div>
+        <div class="subjects" id="subjectGrid" role="group" aria-label="Subjects"></div>
+      </section>
+
+      <section class="step" aria-labelledby="step2Title">
+        <div class="step-head">
+          <span class="step-num">2</span>
+          <h2 id="step2Title">Pick a topic and a paper</h2>
+          <span class="chosen">Selected: <strong id="chosenTopicPaper">—</strong></span>
+        </div>
+        <div class="pick-grid">
+          <div>
+            <label for="topicSelect">Topic</label>
+            <select id="topicSelect"></select>
+          </div>
+          <div>
+            <label>Paper</label>
+            <div class="papers" id="paperList" role="group" aria-label="Papers"></div>
+          </div>
+        </div>
+        <div class="paper-info" id="paperInfo"></div>
+        <p class="step-note" id="pickNote">Please choose a subject, a topic and a paper first.</p>
+      </section>
+
+      <section class="step" aria-labelledby="step3Title">
+        <div class="step-head">
+          <span class="step-num">3</span>
+          <h2 id="step3Title">Practise</h2>
+        </div>
+        <button type="button" class="btn-primary" id="genBtn">Give me a question</button>
+        <p class="hint">One fresh, original question on your topic, in the format of the paper you picked — with its command term and marks, just like the real paper.</p>
+
+        <div id="questionWrap" hidden>
+          <div class="qcard">
+            <div class="qmeta" id="qMeta"></div>
+            <div class="md-body" id="questionBody"></div>
+          </div>
+
+          <div class="timer-box" aria-label="Practice timer">
+            <span class="timer-display" id="timerDisplay">15:00</span>
+            <button type="button" class="btn-small" id="timerToggle">Start timer</button>
+            <button type="button" class="btn-small" id="timerReset">Reset</button>
+            <label class="tlabel" for="timerMins">Minutes</label>
+            <input type="number" id="timerMins" min="1" max="240" value="15" />
+            <span class="tlabel" id="timerNote"></span>
+          </div>
+
+          <label for="answerInput" style="display:block;font-weight:650;margin-top:18px">Your answer</label>
+          <textarea id="answerInput" rows="9" maxlength="12000" placeholder="Write your answer here, showing your working — the marking looks for the same points an examiner looks for. For a multiple-choice question, just type the letter."></textarea>
+          <p class="char-count"><span id="wordCount">0</span> words · <span id="charCount">0</span> / 12,000 characters</p>
+          <div class="privacy-note">Please don&rsquo;t type anything sensitive — no names or school details. This website does not store your questions or answers on any server.</div>
+          <div class="actions-row">
+            <button type="button" class="btn-primary" id="markBtn">Mark my answer</button>
+            <button type="button" class="btn-secondary" id="modelBtn">Show model answer</button>
+            <button type="button" class="btn-secondary" id="pdfBtn">Download session (PDF)</button>
+            <button type="button" class="btn-ghost" id="newQBtn">New question</button>
+          </div>
+        </div>
+
+        <div class="status-box" id="statusBox" role="alert"></div>
+      </section>
+
+      <section class="step" id="resultSection" hidden aria-labelledby="resultTitle">
+        <div class="step-head">
+          <span class="step-num">4</span>
+          <h2 id="resultTitle">Your marking</h2>
+        </div>
+        <div class="score-banner"><span class="score" id="scoreText"></span><span class="of" id="scoreOf"></span></div>
+        <table class="points" id="pointsTable">
+          <thead><tr><th>Markscheme point</th><th>Verdict</th><th>Comment</th></tr></thead>
+          <tbody id="pointsBody"></tbody>
+        </table>
+        <div class="feedback-box" id="feedbackBox">
+          <h3>Feedback</h3>
+          <div class="md-body" id="feedbackBody"></div>
+        </div>
+        <div class="model-box" id="modelSection" hidden>
+          <h3 style="font-size:1rem;color:var(--accent-deep);margin:0 0 8px">Model answer</h3>
+          <div class="md-body" id="modelBody"></div>
+        </div>
+        <p class="not-official">Marking is by an AI against a model markscheme — not an IB examiner. Use it to see what each mark is looking for.</p>
+      </section>
+
+      <section class="step" aria-labelledby="coverageTitle">
+        <div class="step-head">
+          <span class="step-num">5</span>
+          <h2 id="coverageTitle">Coverage checklist</h2>
+        </div>
+        <p class="hint" style="margin-top:0">Tick off each topic as you master it, so nothing in the syllabus is silently left unrevised.</p>
+        <div style="max-width:420px;margin-bottom:6px">
+          <label for="coverageSubject" style="display:block;font-size:0.85rem;font-weight:650;color:var(--ink-2);margin:0 0 7px 2px">Subject</label>
+          <select id="coverageSubject"></select>
+        </div>
+        <p class="coverage-progress" id="coverageProgress"></p>
+        <ul class="coverage-list" id="coverageList"></ul>
+        <div class="actions-row">
+          <button type="button" class="btn-ghost" id="coverageReset">Clear ticks for this subject</button>
+        </div>
+        <p class="hint">Your ticks are kept only on this device, in your browser — they are never sent anywhere.</p>
+      </section>
+
+      <section class="step how-box" aria-labelledby="howTitle">
+        <div class="step-head">
+          <span class="step-num">?</span>
+          <h2 id="howTitle">How PaperWise works</h2>
+        </div>
+        <p><strong>Original questions.</strong> Questions are original, written to the IB syllabus — not past-paper questions. Each one is built from the subject's official topic list, command terms and paper format, with mark allocations like the real paper.</p>
+        <p><strong>Examiner-style marking.</strong> When you ask for marking, your answer is checked point by point against the question's model markscheme: what earned each mark, what is missing, and a model answer to compare against. Marking is by an AI against a model markscheme — not an IB examiner, and a practice score is a guide, not a grade prediction.</p>
+        <p><strong>Subjects.</strong> Mathematics AA HL · Physics HL · English A: Language and Literature HL · Economics SL · Computer Science SL (the new course, first assessment 2027) · French B SL.</p>
+        <p><strong>Privacy.</strong> This website does not store your questions or answers on any server. The only thing saved anywhere is your coverage checklist, and that lives in your own browser on this device.</p>
+        <p><strong>Fair use.</strong> Practice is limited to 25 questions and markings a day per visitor, so the free service stays usable for everyone.</p>
+        <p><strong>From BWise Overseas.</strong> PaperWise is one of the free tools at <a href="https://www.bwiseoverseas.com">BWise Overseas</a>, where study, work and relocation decisions are checked against official sources. The other tools — Uni Fact Check, the Relocation Assessment and CareerCompass — are free too.</p>
+      </section>
+
+      <footer class="site">PaperWise — free IBDP practice. Questions are original, written to the IB syllabus — not past-paper questions.</footer>
+    </div>
+
+    <footer class="bwise">
+      <div class="fwrap foot">
+        <div><img class="footer-logo" src="https://bwiseoverseas.com/assets/images/brand/bwise-logo-footer.webp" alt="BWise Overseas" width="550" height="177"><br />Study. Work. Move. Decided on facts.<div class="social-row"><a href="https://youtube.com/@bwiseoverseas" target="_blank" rel="noopener" aria-label="BWise Overseas on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2C0 7.93 0 12 0 12s0 4.07.5 5.8a3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14C24 16.07 24 12 24 12s0-4.07-.5-5.8zM9.6 15.6V8.4l6.27 3.6z"/></svg></a><a href="https://www.linkedin.com/company/bwise-overseas/" target="_blank" rel="noopener" aria-label="BWise Overseas on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></a><a href="https://www.instagram.com/bwiseoverseas" target="_blank" rel="noopener" aria-label="BWise Overseas on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23a3.7 3.7 0 0 1-.9 1.38c-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 0 0-2.13 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.8.72 1.48 1.38 2.13a5.88 5.88 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.13-1.38 5.88 5.88 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4zm7.85-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z"/></svg></a><a href="https://facebook.com/bwiseoverseas" target="_blank" rel="noopener" aria-label="BWise Overseas on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.62 23.1 24 18.1 24 12.07z"/></svg></a></div></div>
+        <nav aria-label="Footer">
+          <a href="https://bwiseoverseas.com/admissions-fact-check.html">Uni Fact Check</a>
+          <a href="https://bwiseoverseas.com/pathway-check/">Relocation Assessment</a>
+          <a href="https://bwiseoverseas.com/career-compass/">CareerCompass</a>
+          <a href="mailto:inquiry@bwiseoverseas.com">inquiry@bwiseoverseas.com</a>
+          <a href="https://bwiseoverseas.com/">bwiseoverseas.com</a>
+          <a href="https://bwiseoverseas.com/privacy-policy.html">Privacy Policy</a>
+          <a href="https://bwiseoverseas.com/terms-of-use.html">Terms of Use</a>
+          <a href="https://bwiseoverseas.com/disclaimer.html">Disclaimer</a>
+          <a href="https://youtube.com/@bwiseoverseas" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.linkedin.com/company/bwise-overseas/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://instagram.com/bwiseoverseas" target="_blank" rel="noopener">Instagram</a>
+        </nav>
+        <div>© 2026 BWise Overseas</div>
+      </div>
+    </footer>
+
+    <script>
+    (function () {
+      var btn = document.getElementById("menuBtn"), links = document.getElementById("navLinks");
+      if (!btn || !links) return;
+      btn.addEventListener("click", function () {
+        var open = links.classList.toggle("open");
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+        btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      });
+    })();
+    </script>
+
+    <script>
+    "use strict";
+    var API_BASE = "https://paperwise.guhadeepanjan.workers.dev";
+
+    var SUBJECTS = [
+      {
+        id: "mathematics-aa-hl", name: "Mathematics AA", short: "Maths AA HL", level: "Higher Level",
+        desc: "Analysis and Approaches — calculus, functions, vectors, proof.",
+        groups: [
+          ["Topic 1 — Number and algebra", ["1.1 Scientific notation (a × 10^k)", "1.2 Arithmetic sequences and series", "1.3 Geometric sequences and series", "1.4 Financial applications of sequences", "1.5 Laws of exponents; introduction to logarithms", "1.6 Simple deductive proof", "1.7 Rational exponents and laws of logarithms", "1.8 Infinite convergent geometric series", "1.9 The binomial theorem", "1.10 Counting principles; binomial theorem for rational exponents (AHL)", "1.11 Partial fractions (AHL)", "1.12 Complex numbers: Cartesian form (AHL)", "1.13 Polar and Euler form of complex numbers (AHL)", "1.14 De Moivre's theorem (AHL)", "1.15 Proof by induction and contradiction (AHL)", "1.16 Systems of linear equations (AHL)"]],
+          ["Topic 2 — Functions", ["2.1 Straight lines; parallel and perpendicular", "2.2 Concept of a function; inverse functions", "2.3 Graphs of functions", "2.4 Key features of graphs", "2.5 Composite functions; finding inverses", "2.6 Quadratic functions", "2.7 Quadratic equations, inequalities and the discriminant", "2.8 Reciprocal and rational functions", "2.9 Exponential and logarithmic functions", "2.10 Solving equations graphically and analytically", "2.11 Transformations of graphs", "2.12 Polynomial functions; factor and remainder theorems (AHL)", "2.13 Rational functions; oblique asymptotes (AHL)", "2.14 Odd and even functions (AHL)", "2.15 Solving inequalities g(x) ≥ f(x) (AHL)", "2.16 Graphs of |f(x)| and f(|x|) (AHL)"]],
+          ["Topic 3 — Geometry and trigonometry", ["3.1 3D geometry: volume, surface area, angles", "3.2 Sine rule, cosine rule, area of a triangle", "3.3 Applications of trigonometry", "3.4 Radian measure; arc length and sector area", "3.5 Unit circle; the ambiguous case", "3.6 Trigonometric identities; double-angle formulae", "3.7 Trigonometric functions and their graphs; modelling", "3.8 Solving trigonometric equations", "3.9 Reciprocal and inverse trigonometric functions", "3.10 Compound-angle identities (AHL)", "3.11 Relationships between trigonometric functions (AHL)", "3.12 Vectors in 2D and 3D (AHL)", "3.13 Scalar product; angle between vectors (AHL)", "3.14 Vector equation of a line (AHL)", "3.15 Intersecting, parallel and skew lines (AHL)", "3.16 Vector (cross) product (AHL)", "3.17 Vector equations of a plane (AHL)", "3.18 Intersections of lines and planes (AHL)"]],
+          ["Topic 4 — Statistics and probability", ["4.1 Population, sample, sampling bias, outliers", "4.2 Presenting data: histograms, box plots", "4.3 Measures of central tendency and dispersion", "4.4 Correlation and regression (y on x)", "4.5 Probability basics; expected frequency", "4.6 Venn and tree diagrams; conditional probability", "4.7 Discrete random variables; expected value", "4.8 Binomial distribution", "4.9 Normal distribution", "4.10 Regression of x on y; extrapolation", "4.11 Conditional probability; independence", "4.12 Standardisation; unknown mean and standard deviation", "4.13 Bayes' theorem (AHL)", "4.14 Continuous random variables and pdfs (AHL)"]],
+          ["Topic 5 — Calculus", ["5.1 Introduction to differentiation; limits", "5.2 Increasing and decreasing functions", "5.3 Derivatives of polynomials", "5.4 Tangents and normals", "5.5 Introduction to integration", "5.6 Chain, product and quotient rules", "5.7 Second derivative; links between f, f' and f''", "5.8 Local maxima and minima; optimisation", "5.9 Kinematics", "5.10 Indefinite integrals", "5.11 Definite integrals; areas between curves", "5.12 Continuity, differentiability, first principles (AHL)", "5.13 L'Hôpital's rule and Maclaurin series (AHL)", "5.14 Implicit differentiation; related rates (AHL)", "5.15 Further derivatives and integrals (AHL)", "5.16 Integration by substitution and by parts (AHL)", "5.17 Volumes of revolution (AHL)", "5.18 First-order differential equations (AHL)", "5.19 Maclaurin series (AHL)"]]
+        ],
+        papers: [
+          { id: "Paper 1", dur: "2 hours", mins: 120, marks: 110, note: "No calculator — exact, analytic methods. Section A short-response, Section B extended-response." },
+          { id: "Paper 2", dur: "2 hours", mins: 120, marks: 110, note: "Graphic display calculator required. Same shape as Paper 1, solved with technology." },
+          { id: "Paper 3", dur: "1 hour 15 minutes", mins: 75, marks: 55, note: "HL only — two extended problem-solving questions that blend topics. GDC required." }
+        ]
+      },
+      {
+        id: "physics-hl", name: "Physics", short: "Physics HL", level: "Higher Level",
+        desc: "Themes A–E on the 2023 syllabus — mechanics, waves, fields, quantum.",
+        groups: [
+          ["Theme A — Space, time and motion", ["A.1 Kinematics", "A.2 Forces and momentum", "A.3 Work, energy and power", "A.4 Rigid body mechanics (HL)", "A.5 Galilean and special relativity (HL)"]],
+          ["Theme B — The particulate nature of matter", ["B.1 Thermal energy transfers", "B.2 Greenhouse effect", "B.3 Gas laws", "B.4 Thermodynamics (HL)", "B.5 Current and circuits"]],
+          ["Theme C — Wave behaviour", ["C.1 Simple harmonic motion", "C.2 Wave model", "C.3 Wave phenomena", "C.4 Standing waves and resonance", "C.5 Doppler effect"]],
+          ["Theme D — Fields", ["D.1 Gravitational fields", "D.2 Electric and magnetic fields", "D.3 Motion in electromagnetic fields", "D.4 Induction (HL)"]],
+          ["Theme E — Nuclear and quantum physics", ["E.1 Structure of the atom", "E.2 Quantum physics (HL)", "E.3 Radioactive decay", "E.4 Fission", "E.5 Fusion and stars"]]
+        ],
+        papers: [
+          { id: "Paper 1A", dur: "2 hours for Papers 1A + 1B together", mins: 120, marks: 40, note: "Multiple choice across the whole syllabus. Type the letter of your answer." },
+          { id: "Paper 1B", dur: "2 hours for Papers 1A + 1B together", mins: 120, marks: 20, note: "Data-based and experimental questions — graphs, uncertainties, evaluation of claims." },
+          { id: "Paper 2", dur: "2 hours 30 minutes", mins: 150, marks: 90, note: "Short-answer and extended-response questions; long questions often link two themes. Calculator and data booklet allowed." }
+        ]
+      },
+      {
+        id: "english-a-language-and-literature-hl", name: "English A: Language & Literature", short: "English A HL", level: "Higher Level",
+        desc: "Guided textual analysis, comparative essays and the HL essay.",
+        groups: [
+          ["Areas of exploration", ["Readers, writers and texts", "Time and space", "Intertextuality: connecting texts"]]
+        ],
+        papers: [
+          { id: "Paper 1", dur: "2 hours 15 minutes", mins: 135, marks: 40, note: "Guided textual analysis of two unseen non-literary texts. Practice here uses ONE text (20 marks) so you can work in depth." },
+          { id: "Paper 2", dur: "1 hour 45 minutes", mins: 105, marks: 30, note: "Comparative essay: answer the question using two literary works you have studied. Name the works in your answer." },
+          { id: "HL Essay", dur: "Coursework (1,200–1,500 words)", mins: null, marks: 20, note: "Practise a line of inquiry on a work or body of work you have studied. Name it in your answer." }
+        ]
+      },
+      {
+        id: "economics-sl", name: "Economics", short: "Economics SL", level: "Standard Level",
+        desc: "Micro, macro and the global economy — diagrams, data and evaluation.",
+        groups: [
+          ["Unit 1 — Introduction to economics", ["1.1 What is economics?", "1.2 How do economists approach the world?"]],
+          ["Unit 2 — Microeconomics", ["2.1 Demand", "2.2 Supply", "2.3 Competitive market equilibrium", "2.5 Elasticity of demand", "2.6 Elasticity of supply", "2.7 Role of government in microeconomics", "2.8 Market failure — externalities and common pool resources", "2.9 Market failure — public goods"]],
+          ["Unit 3 — Macroeconomics", ["3.1 Measuring economic activity", "3.2 Aggregate demand and aggregate supply", "3.3 Macroeconomic objectives", "3.4 Economics of inequality and poverty", "3.5 Monetary policy", "3.6 Fiscal policy", "3.7 Supply-side policies"]],
+          ["Unit 4 — The global economy", ["4.1 Benefits of international trade", "4.2 Types of trade protection", "4.3 Arguments for and against trade protection", "4.4 Economic integration", "4.5 Exchange rates", "4.6 Balance of payments", "4.7 Sustainable development", "4.8 Measuring development", "4.9 Barriers to economic growth and development", "4.10 Growth and development strategies"]]
+        ],
+        papers: [
+          { id: "Paper 1", dur: "1 hour 15 minutes (+ 5 minutes reading)", mins: 75, marks: 25, note: "Extended response: part (a) explain/analyse [10], part (b) evaluate [15]. No calculator. Describe your diagram fully in words — labels, curves, shifts." },
+          { id: "Paper 2", dur: "1 hour 45 minutes (+ 5 minutes reading)", mins: 105, marks: 40, note: "Data response on an extract: definitions, calculations, a diagram, and a final evaluation. Calculator allowed." }
+        ]
+      },
+      {
+        id: "computer-science-sl", name: "Computer Science", short: "Computer Science SL", level: "Standard Level · New course",
+        desc: "The new course (first assessment 2027): Themes A and B.",
+        groups: [
+          ["Theme A — Concepts of computer science", ["A.1 Computer fundamentals", "A.2 Networks", "A.3 Databases", "A.4 Machine learning"]],
+          ["Theme B — Computational thinking and problem-solving", ["B.1 Computational thinking", "B.2 Programming", "B.3 Object-oriented programming"]]
+        ],
+        papers: [
+          { id: "Paper 1", dur: "1 hour 15 minutes", mins: 75, marks: 50, note: "Theme A content, including case-study-style questions. Only for Theme A topics.", only: "A" },
+          { id: "Paper 2", dur: "1 hour 15 minutes", mins: 75, marks: 50, note: "Theme B content — code in Python (the paper is also printed in Java). Only for Theme B topics.", only: "B" }
+        ]
+      },
+      {
+        id: "french-b-sl", name: "French B", short: "French B SL", level: "Standard Level",
+        desc: "Five themes — writing tasks and reading comprehension, in French.",
+        groups: [
+          ["Theme 1 — Identités (Identities)", ["Identités — the whole theme", "Modes de vie (lifestyles)", "Santé et bien-être (health and well-being)", "Croyances et valeurs (beliefs and values)", "Sous-cultures (subcultures)", "Langue et identité (language and identity)"]],
+          ["Theme 2 — Expériences (Experiences)", ["Expériences — the whole theme", "Loisirs (leisure activities)", "Vacances et voyages (holidays and travel)", "Histoires de vie (life stories)", "Rites de passage (rites of passage)", "Coutumes et traditions (customs and traditions)", "Migration"]],
+          ["Theme 3 — Ingéniosité humaine (Human ingenuity)", ["Ingéniosité humaine — the whole theme", "Divertissement (entertainment)", "Expressions artistiques (artistic expressions)", "Communication et médias (communication and media)", "Technologie (technology)", "Innovation scientifique (scientific innovation)"]],
+          ["Theme 4 — Organisation sociale (Social organization)", ["Organisation sociale — the whole theme", "Relations sociales (social relationships)", "Communauté (community)", "Engagement social (social engagement)", "Éducation (education)", "Le monde du travail (the workplace)"]],
+          ["Theme 5 — Partage de la planète (Sharing the planet)", ["Partage de la planète — the whole theme", "Environnement et changement climatique (the environment)", "Droits de l'homme (human rights)", "Paix et conflits (peace and conflict)", "Égalité (equality)", "Mondialisation (globalisation)"]]
+        ],
+        papers: [
+          { id: "Paper 1", dur: "1 hour 15 minutes", mins: 75, marks: 30, note: "Writing: one task, 250–400 words in French, in the text type and register the task sets. No dictionary." },
+          { id: "Paper 2 (Reading)", dur: "1 hour", mins: 60, marks: 40, note: "Reading comprehension on an original French text. Answer in French. No dictionary." }
+        ]
+      }
+    ];
+
+    var state = {
+      subject: null, topic: null, paper: null,
+      question: null, marking: null, modelShown: false, busy: false
+    };
+
+    function $(id) { return document.getElementById(id); }
+    function esc(s) {
+      return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    /* ---------- Minimal markdown renderer ---------- */
+    function mdInline(s) {
+      s = esc(s);
+      s = s.replace(/`([^`]+)`/g, "<code>$1</code>");
+      s = s.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+      s = s.replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<em>$2</em>");
+      s = s.replace(/\[([^\]]+)\]\(([^)]+)\)/g, "$1");
+      return s;
+    }
+    function mdToHtml(md) {
+      var lines = String(md || "").split(/\r?\n/), out = [], i = 0;
+      function flushList(tag, items) { out.push("<" + tag + ">" + items.map(function (t) { return "<li>" + mdInline(t) + "</li>"; }).join("") + "</" + tag + ">"); }
+      while (i < lines.length) {
+        var line = lines[i];
+        if (/^```/.test(line)) {
+          var buf = [];
+          i++;
+          while (i < lines.length && !/^```/.test(lines[i])) { buf.push(lines[i]); i++; }
+          i++;
+          out.push("<pre>" + esc(buf.join("\n")) + "</pre>");
+          continue;
+        }
+        var h = line.match(/^#{1,4}\s+(.*)$/);
+        if (h) { out.push("<h3>" + mdInline(h[1]) + "</h3>"); i++; continue; }
+        if (/^\s*[-*]\s+/.test(line)) {
+          var ul = [];
+          while (i < lines.length && /^\s*[-*]\s+/.test(lines[i])) { ul.push(lines[i].replace(/^\s*[-*]\s+/, "")); i++; }
+          flushList("ul", ul); continue;
+        }
+        if (/^\s*\d+[.)]\s+/.test(line)) {
+          var ol = [];
+          while (i < lines.length && /^\s*\d+[.)]\s+/.test(lines[i])) { ol.push(lines[i].replace(/^\s*\d+[.)]\s+/, "")); i++; }
+          flushList("ol", ol); continue;
+        }
+        if (line.trim() === "") { i++; continue; }
+        var para = [line.trim()];
+        i++;
+        while (i < lines.length && lines[i].trim() !== "" && !/^#{1,4}\s/.test(lines[i]) && !/^\s*[-*]\s+/.test(lines[i]) && !/^\s*\d+[.)]\s+/.test(lines[i]) && !/^```/.test(lines[i])) {
+          para.push(lines[i].trim()); i++;
+        }
+        out.push("<p>" + mdInline(para.join(" ")) + "</p>");
+      }
+      return out.join("\n");
+    }
+
+    /* ---------- Pickers ---------- */
+    function subjectById(id) { return SUBJECTS.filter(function (s) { return s.id === id; })[0] || null; }
+
+    function renderSubjects() {
+      $("subjectGrid").innerHTML = SUBJECTS.map(function (s) {
+        return '<button type="button" class="subject-card" data-subject="' + s.id + '" aria-pressed="false">' +
+          '<span class="slevel">' + esc(s.level) + '</span>' +
+          '<span class="sname">' + esc(s.name) + '</span>' +
+          '<span class="sdesc">' + esc(s.desc) + '</span></button>';
+      }).join("");
+      Array.prototype.forEach.call(document.querySelectorAll(".subject-card"), function (card) {
+        card.addEventListener("click", function () { selectSubject(card.getAttribute("data-subject")); });
+      });
+    }
+
+    function papersFor(subject, topic) {
+      if (!subject) return [];
+      return subject.papers.filter(function (p) {
+        if (!p.only) return true;
+        return topic && topic.charAt(0) === p.only;
+      });
+    }
+
+    function renderTopics() {
+      var sel = $("topicSelect");
+      var s = state.subject;
+      if (!s) { sel.innerHTML = '<option value="">Choose a subject first</option>'; return; }
+      var html = "";
+      s.groups.forEach(function (g) {
+        html += '<optgroup label="' + esc(g[0]) + '">';
+        g[1].forEach(function (t) { html += '<option value="' + esc(t) + '">' + esc(t) + '</option>'; });
+        html += "</optgroup>";
+      });
+      sel.innerHTML = html;
+      state.topic = sel.value;
+    }
+
+    function renderPapers() {
+      var s = state.subject;
+      var list = papersFor(s, state.topic);
+      if (state.paper && !list.some(function (p) { return p.id === state.paper.id; })) state.paper = null;
+      if (!state.paper && list.length) state.paper = list[0];
+      $("paperList").innerHTML = list.map(function (p) {
+        return '<button type="button" class="paper-pill" data-paper="' + esc(p.id) + '" aria-pressed="' + (state.paper && state.paper.id === p.id ? "true" : "false") + '">' + esc(p.id) + '</button>';
+      }).join("");
+      Array.prototype.forEach.call(document.querySelectorAll(".paper-pill"), function (pill) {
+        pill.addEventListener("click", function () {
+          state.paper = (papersFor(state.subject, state.topic).filter(function (p) { return p.id === pill.getAttribute("data-paper"); })[0]) || null;
+          renderPapers(); updateChosen();
+        });
+      });
+      var info = $("paperInfo");
+      if (state.paper) {
+        info.innerHTML = "<strong>" + esc(state.paper.id) + "</strong> · " + esc(state.paper.dur) + " · " + state.paper.marks + " marks in the full paper. " + esc(state.paper.note);
+        info.classList.add("show");
+        $("timerNote").textContent = "The full " + state.paper.id + " lasts " + state.paper.dur + " — the timer is set for one question.";
+      } else {
+        info.classList.remove("show");
+        $("timerNote").textContent = "";
+      }
+    }
+
+    function updateChosen() {
+      $("chosenSubject").textContent = state.subject ? state.subject.short : "—";
+      $("chosenTopicPaper").textContent = state.subject && state.topic && state.paper
+        ? state.topic + " · " + state.paper.id : "—";
+    }
+
+    function selectSubject(id) {
+      state.subject = subjectById(id);
+      state.paper = null;
+      Array.prototype.forEach.call(document.querySelectorAll(".subject-card"), function (c) {
+        c.setAttribute("aria-pressed", c.getAttribute("data-subject") === id ? "true" : "false");
+      });
+      renderTopics(); renderPapers(); updateChosen();
+    }
+
+    $("topicSelect").addEventListener("change", function () {
+      state.topic = this.value;
+      renderPapers(); updateChosen();
+    });
+
+    /* ---------- Status / errors ---------- */
+    var lastAction = null;
+    function showStatus(kind, title, msg, retry) {
+      var box = $("statusBox");
+      box.className = "status-box show " + kind;
+      box.innerHTML = "<h3>" + esc(title) + "</h3><p>" + esc(msg) + "</p>" +
+        (retry ? '<button type="button" class="btn-secondary" id="retryBtn">Try again</button>' : "");
+      if (retry) $("retryBtn").addEventListener("click", function () { hideStatus(); if (lastAction) lastAction(); });
+    }
+    function hideStatus() { var box = $("statusBox"); box.className = "status-box"; box.innerHTML = ""; }
+    function showBusy(msg) { showStatus("busy", "Working on it…", msg, false); }
+
+    var ERROR_STATES = {
+      busy: ["The practice engine is busy.", "Too many students are practising right now, or the free service is at its limit. Your work is still on this page — please try again in a moment."],
+      limit: ["That's today's practice limit.", "You have used today's allowance of questions and markings. It resets tomorrow — your coverage checklist still works."],
+      too_long: ["That answer is too long to mark.", "Please trim your answer and try again — the limit is 12,000 characters."],
+      bad_request: ["Something was missing.", "Please check you have chosen a subject, a topic and a paper, then try again."],
+      bad_response: ["The engine sent back something unreadable.", "That sometimes happens — please try again."],
+      unreachable: ["PaperWise cannot be reached just now.", "Something is wrong at our end, not yours. Your work is still on this page — please try again shortly."]
+    };
+    function showError(code) {
+      var e = ERROR_STATES[code] || ERROR_STATES.unreachable;
+      showStatus("error", e[0], e[1], code !== "limit");
+    }
+
+    function postJson(path, payload) {
+      var ctrl = new AbortController();
+      var timer = setTimeout(function () { ctrl.abort(); }, 240000);
+      return fetch(API_BASE + path, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+        signal: ctrl.signal
+      }).then(function (res) {
+        clearTimeout(timer);
+        return res.json().catch(function () { return {}; }).then(function (data) {
+          if (!res.ok) { var err = new Error(data.code || "unreachable"); err.code = data.code || "unreachable"; throw err; }
+          return data;
+        });
+      }).catch(function (err) {
+        clearTimeout(timer);
+        if (err && err.code) throw err;
+        var e2 = new Error("unreachable"); e2.code = "unreachable"; throw e2;
+      });
+    }
+
+    /* ---------- Generate ---------- */
+    function setBusy(b) {
+      state.busy = b;
+      $("genBtn").disabled = b;
+      $("markBtn").disabled = b;
+    }
+    function doGenerate() {
+      if (!state.subject || !state.topic || !state.paper) { $("pickNote").classList.add("show"); return; }
+      $("pickNote").classList.remove("show");
+      lastAction = doGenerate;
+      setBusy(true);
+      showBusy("Writing your question on " + state.topic + " — this can take a minute or so.");
+      postJson("/api/generate", { subject: state.subject.id, topic: state.topic, paper: state.paper.id })
+        .then(function (data) {
+          hideStatus(); setBusy(false);
+          state.question = data;
+          state.marking = null; state.modelShown = false;
+          $("resultSection").hidden = true;
+          $("modelSection").hidden = true;
+          $("questionWrap").hidden = false;
+          $("qMeta").innerHTML =
+            '<span class="chip">' + esc(state.subject.short) + '</span>' +
+            '<span class="chip">' + esc(state.topic) + '</span>' +
+            '<span class="chip">' + esc(state.paper.id) + '</span>' +
+            (data.commandTerm ? '<span class="chip violet">Command term: ' + esc(data.commandTerm) + '</span>' : "") +
+            (data.marks ? '<span class="chip violet">' + data.marks + ' marks</span>' : "");
+          $("questionBody").innerHTML = mdToHtml(data.question);
+          $("answerInput").value = "";
+          updateCounts();
+          stopTimer(); resetTimer();
+          $("questionWrap").scrollIntoView({ behavior: "smooth", block: "start" });
+        })
+        .catch(function (err) { setBusy(false); showError(err.code); });
+    }
+    $("genBtn").addEventListener("click", doGenerate);
+    $("newQBtn").addEventListener("click", function () {
+      $("questionWrap").hidden = true;
+      $("resultSection").hidden = true;
+      state.question = null; state.marking = null;
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    /* ---------- Marking ---------- */
+    function doMark() {
+      if (!state.question) return;
+      var answer = $("answerInput").value;
+      if (!answer.trim()) {
+        showStatus("error", "There's nothing to mark yet.", "Write your answer in the box first — even a partial attempt shows you which marks you are picking up.", false);
+        return;
+      }
+      lastAction = doMark;
+      setBusy(true);
+      showBusy("Marking your answer point by point — this can take a minute or so.");
+      postJson("/api/mark", {
+        subject: state.subject.id,
+        question: state.question.question,
+        markscheme: state.question.markscheme,
+        studentAnswer: answer
+      }).then(function (data) {
+        hideStatus(); setBusy(false);
+        state.marking = data;
+        $("pointsTable").style.display = "";
+        $("feedbackBox").style.display = "";
+        $("scoreText").textContent = data.score;
+        $("scoreOf").textContent = "out of " + data.maxScore + " marks";
+        $("pointsBody").innerHTML = data.pointByPoint.map(function (p) {
+          return '<tr class="' + (p.awarded ? "got" : "missed") + '"><td>' + esc(p.point) + '</td>' +
+            '<td class="verdict ' + (p.awarded ? "got" : "missed") + '">' + (p.awarded ? "✓ Got it" : "✗ Missed") + '</td>' +
+            '<td>' + esc(p.comment) + '</td></tr>';
+        }).join("");
+        $("feedbackBody").innerHTML = mdToHtml(data.feedback);
+        if (data.modelAnswer) {
+          state.question.modelAnswer = data.modelAnswer;
+        }
+        $("resultSection").hidden = false;
+        $("resultSection").scrollIntoView({ behavior: "smooth", block: "start" });
+      }).catch(function (err) { setBusy(false); showError(err.code); });
+    }
+    $("markBtn").addEventListener("click", doMark);
+
+    $("modelBtn").addEventListener("click", function () {
+      if (!state.question) return;
+      var ma = (state.marking && state.marking.modelAnswer) || state.question.modelAnswer;
+      if (!ma) return;
+      state.modelShown = true;
+      $("modelBody").innerHTML = mdToHtml(ma);
+      $("modelSection").hidden = false;
+      if ($("resultSection").hidden) {
+        /* Model answer requested without marking: show it in the results area. */
+        $("scoreText").textContent = "—";
+        $("scoreOf").textContent = "Model answer only — no marking yet";
+        $("pointsBody").innerHTML = "";
+        $("feedbackBox").style.display = "none";
+        $("pointsTable").style.display = "none";
+        $("resultSection").hidden = false;
+      }
+      $("modelSection").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    /* ---------- Answer counts ---------- */
+    function updateCounts() {
+      var v = $("answerInput").value;
+      $("charCount").textContent = v.length;
+      $("wordCount").textContent = v.trim() ? v.trim().split(/\s+/).length : 0;
+    }
+    $("answerInput").addEventListener("input", updateCounts);
+
+    /* ---------- Timer ---------- */
+    var timerLeft = 15 * 60, timerInt = null;
+    function fmt(s) { s = Math.max(0, s); var m = Math.floor(s / 60), r = s % 60; return (m < 10 ? "0" : "") + m + ":" + (r < 10 ? "0" : "") + r; }
+    function drawTimer() {
+      var d = $("timerDisplay");
+      d.textContent = fmt(timerLeft) + (timerLeft === 0 ? " — time's up" : "");
+      d.classList.toggle("over", timerLeft === 0);
+    }
+    function stopTimer() { if (timerInt) { clearInterval(timerInt); timerInt = null; } $("timerToggle").textContent = "Start timer"; }
+    function resetTimer() { stopTimer(); timerLeft = Math.max(1, parseInt($("timerMins").value, 10) || 15) * 60; drawTimer(); }
+    $("timerToggle").addEventListener("click", function () {
+      if (timerInt) { stopTimer(); return; }
+      if (timerLeft === 0) resetTimer();
+      timerInt = setInterval(function () { timerLeft--; drawTimer(); if (timerLeft <= 0) stopTimer(); }, 1000);
+      $("timerToggle").textContent = "Pause timer";
+    });
+    $("timerReset").addEventListener("click", resetTimer);
+    $("timerMins").addEventListener("change", resetTimer);
+
+    /* ---------- Coverage checklist (localStorage only) ---------- */
+    var COV_KEY = "paperwiseCoverageV1";
+    function loadCoverage() { try { return JSON.parse(localStorage.getItem(COV_KEY) || "{}"); } catch (e) { return {}; } }
+    function saveCoverage(c) { try { localStorage.setItem(COV_KEY, JSON.stringify(c)); } catch (e) { /* private mode */ } }
+    function renderCoverage() {
+      var sid = $("coverageSubject").value;
+      var s = subjectById(sid);
+      var cov = loadCoverage();
+      var mine = cov[sid] || {};
+      var total = 0, done = 0, html = "";
+      s.groups.forEach(function (g) {
+        html += '<li class="group-label">' + esc(g[0]) + '</li>';
+        g[1].forEach(function (t) {
+          total++;
+          var on = !!mine[t];
+          if (on) done++;
+          html += '<li class="item"><input type="checkbox" id="cov-' + total + '" data-topic="' + esc(t) + '"' + (on ? " checked" : "") + '><label for="cov-' + total + '">' + esc(t) + '</label></li>';
+        });
+      });
+      $("coverageList").innerHTML = html;
+      $("coverageProgress").textContent = done + " of " + total + " topics ticked for " + s.short + ".";
+      Array.prototype.forEach.call($("coverageList").querySelectorAll("input[type=checkbox]"), function (cb) {
+        cb.addEventListener("change", function () {
+          var c = loadCoverage();
+          c[sid] = c[sid] || {};
+          if (cb.checked) c[sid][cb.getAttribute("data-topic")] = true; else delete c[sid][cb.getAttribute("data-topic")];
+          saveCoverage(c);
+          renderCoverage();
+        });
+      });
+    }
+    $("coverageSubject").innerHTML = SUBJECTS.map(function (s) { return '<option value="' + s.id + '">' + esc(s.short) + '</option>'; }).join("");
+    $("coverageSubject").addEventListener("change", renderCoverage);
+    $("coverageReset").addEventListener("click", function () {
+      if (!window.confirm("Clear all coverage ticks for this subject?")) return;
+      var c = loadCoverage();
+      delete c[$("coverageSubject").value];
+      saveCoverage(c);
+      renderCoverage();
+    });
+
+    renderSubjects();
+    renderTopics();
+    renderPapers();
+    renderCoverage();
+    drawTimer();
+    </script>
+
+    <script>
+    "use strict";
+    /* ---------- Session PDF (hand-rolled, no libraries) ---------- */
+    function pdfEscape(s) {
+      return String(s).replace(/[^\x20-\x7E\xA1-\xFF]/g, function (c) {
+              return { "—": "\u0097", "–": "\u0096", "‘": "\u0091", "’": "\u0092", "“": "\u0093", "”": "\u0094", "•": "\u0095", "…": "\u0085", "·": "\u00B7", "✓": "Yes -", "✗": "No -", " ": " " }[c] || "?";
+            })
+            .replace(/\\/g, "\\\\").replace(/\(/g, "\\(").replace(/\)/g, "\\)");
+    }
+    function mdToBlocks(md) {
+      function clean(s) {
+        return s.replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\*([^*\n]+)\*/g, "$1")
+                .replace(/`([^`]+)`/g, "$1").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").trim();
+      }
+      var blocks = [], para = [];
+      function flush() { if (para.length) { blocks.push({ t: "p", text: para.join(" ") }); para = []; } }
+      (md || "").split(/\r?\n/).forEach(function (line) {
+        var h = line.match(/^#{1,4}\s+(.*)$/);
+        var ul = line.match(/^\s*[-*]\s+(.*)$/);
+        var ol = line.match(/^\s*(\d+)[.)]\s+(.*)$/);
+        if (h) { flush(); blocks.push({ t: "h", text: clean(h[1]) }); }
+        else if (ul) { flush(); blocks.push({ t: "ul", text: clean(ul[1]) }); }
+        else if (ol) { flush(); blocks.push({ t: "ol", n: ol[1], text: clean(ol[2]) }); }
+        else if (/^\s*(-{3,}|\*{3,})\s*$/.test(line)) { flush(); }
+        else if (line.trim() === "") { flush(); }
+        else { var c = clean(line.replace(/^\s*>\s?/, "")); if (c) para.push(c); }
+      });
+      flush();
+      return blocks.filter(function (b) { return b.text; });
+    }
+    function textWidth(s, size, bold) {
+      var w = 0;
+      for (var i = 0; i < s.length; i++) {
+        var c = s.charAt(i), u = 0.50;
+        if (c === " ") u = 0.28;
+        else if ("iljtf.,:;'!|()[]".indexOf(c) >= 0) u = 0.32;
+        else if ("mwMW".indexOf(c) >= 0) u = 0.86;
+        else if (c >= "A" && c <= "Z") u = 0.67;
+        else if (c >= "0" && c <= "9") u = 0.56;
+        else if (c === "-") u = 0.36;
+        w += u;
+      }
+      return w * size * (bold ? 1.05 : 1.0);
+    }
+    function wrapWords(text, size, bold, maxW) {
+      var words = String(text).split(/\s+/), lines = [], cur = "";
+      words.forEach(function (wd) {
+        var trial = cur ? cur + " " + wd : wd;
+        if (textWidth(trial, size, bold) > maxW && cur) { lines.push(cur); cur = wd; }
+        else { cur = trial; }
+      });
+      if (cur) lines.push(cur);
+      return lines.length ? lines : [""];
+    }
+
+    function sessionMd() {
+      var parts = [];
+      parts.push("## Your question");
+      parts.push(state.question.question || "");
+      parts.push("## Your answer");
+      var ans = document.getElementById("answerInput").value;
+      parts.push(ans.trim() ? ans : "(No answer written in this session.)");
+      if (state.marking) {
+        parts.push("## Marking — " + state.marking.score + " out of " + state.marking.maxScore);
+        state.marking.pointByPoint.forEach(function (p) {
+          parts.push("- " + (p.awarded ? "GOT IT: " : "MISSED: ") + p.point + " — " + (p.comment || ""));
+        });
+        parts.push("## Feedback");
+        parts.push(state.marking.feedback || "");
+      }
+      var ma = (state.marking && state.marking.modelAnswer) || state.question.modelAnswer;
+      if (ma && (state.marking || state.modelShown)) {
+        parts.push("## Model answer");
+        parts.push(ma);
+      }
+      return parts.join("\n\n");
+    }
+
+    function buildPdf() {
+      var W = 595, H = 842, M = 52, CW = W - 2 * M;
+      var ACCENT = [0.039, 0.184, 0.361], VIOLET = [0.690, 0.553, 0.243],
+          INK = [0.082, 0.133, 0.176], MUTED = [0.306, 0.353, 0.392],
+          FILL = [0.933, 0.949, 0.969], WHITE = [1, 1, 1];
+      var dateStr = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+      var pages = [], ops = null, y = 0;
+      function col(c) { return c[0].toFixed(3) + " " + c[1].toFixed(3) + " " + c[2].toFixed(3); }
+      function rect(x, yTop, w, h, c) { ops.push(col(c) + " rg " + x + " " + (H - yTop - h).toFixed(1) + " " + w + " " + h + " re f"); }
+      function txt(s, x, yBase, font, size, c) {
+        ops.push("BT /" + font + " " + size + " Tf " + col(c) + " rg " + x.toFixed(1) + " " + (H - yBase).toFixed(1) + " Td (" + pdfEscape(s) + ") Tj ET");
+      }
+      function rightTxt(s, font, size, c, yBase) { txt(s, W - M - textWidth(s, size, font === "F2"), yBase, font, size, c); }
+      function newPage(first) {
+        ops = []; pages.push(ops);
+        if (first) {
+          rect(0, 0, W, 106, ACCENT); rect(0, 106, W, 4, VIOLET);
+          txt("PaperWise", M, 56, "F2", 21, WHITE);
+          txt("Practice Session · BWise Overseas", M, 82, "F3", 12.5, WHITE);
+          rightTxt(dateStr, "F1", 9.5, WHITE, 34);
+          y = 132;
+        } else {
+          rect(0, 0, W, 32, ACCENT); rect(0, 32, W, 3, VIOLET);
+          txt("PaperWise - Practice Session", M, 21, "F2", 9.5, WHITE);
+          y = 58;
+        }
+      }
+      function ensure(price) { if (y + price > H - 66) newPage(false); }
+      newPage(true);
+      /* ---- Info box ---- */
+      var rows = [
+        ["SUBJECT", state.subject.name + " (" + state.subject.level + ")"],
+        ["TOPIC", state.topic || ""],
+        ["PAPER", state.paper ? state.paper.id + "  ·  " + (state.question.marks ? state.question.marks + " marks" : "") + (state.question.commandTerm ? "  ·  Command term: " + state.question.commandTerm : "") : ""]
+      ];
+      var boxH = 20 + rows.length * 43 + 4;
+      rect(M, y, CW, boxH, FILL);
+      var by = y + 24;
+      rows.forEach(function (r) {
+        txt(r[0], M + 16, by, "F2", 8, MUTED); by += 16;
+        wrapWords(r[1], 12, true, CW - 32).forEach(function (l) { txt(l, M + 16, by, "F2", 12, ACCENT); by += 15; });
+        by += 12;
+      });
+      y += boxH + 26;
+      /* ---- Body blocks ---- */
+      mdToBlocks(sessionMd()).forEach(function (b) {
+        if (b.t === "h") {
+          ensure(44); y += 12;
+          txt(b.text, M, y + 13, "F2", 13, ACCENT);
+          rect(M, y + 19, 34, 2.6, VIOLET);
+          y += 30;
+        } else if (b.t === "p") {
+          var ls = wrapWords(b.text, 10.5, false, CW);
+          ls.forEach(function (l) { ensure(16); txt(l, M, y + 11, "F1", 10.5, INK); y += 15.5; });
+          y += 5;
+        } else if (b.t === "ul") {
+          var us = wrapWords(b.text, 10.5, false, CW - 18);
+          us.forEach(function (l, i) {
+            ensure(16);
+            if (i === 0) rect(M + 5, y + 4.5, 4, 4, VIOLET);
+            txt(l, M + 18, y + 11, "F1", 10.5, INK); y += 15.5;
+          });
+          y += 3;
+        } else if (b.t === "ol") {
+          var os2 = wrapWords(b.text, 10.5, false, CW - 18);
+          os2.forEach(function (l, i) {
+            ensure(16);
+            if (i === 0) txt(b.n + ".", M + 2, y + 11, "F2", 10.5, ACCENT);
+            txt(l, M + 18, y + 11, "F1", 10.5, INK); y += 15.5;
+          });
+          y += 3;
+        }
+      });
+      /* ---- Footers ---- */
+      pages.forEach(function (p, i) {
+        ops = p;
+        rect(M, H - 54, CW, 0.8, [0.867, 0.894, 0.918]);
+        txt("Questions are original, written to the IB syllabus - not past-paper questions.", M, H - 40, "F1", 8, MUTED);
+        txt("Marking is by an AI against a model markscheme - not an IB examiner.", M, H - 29, "F1", 8, MUTED);
+        rightTxt("Page " + (i + 1) + " of " + pages.length, "F1", 8, MUTED, H - 34);
+      });
+      /* ---- Assemble ---- */
+      var objects = [];
+      objects[1] = "<< /Type /Catalog /Pages 2 0 R >>";
+      var kids = pages.map(function (_, pi) { return (6 + pi * 2) + " 0 R"; }).join(" ");
+      objects[2] = "<< /Type /Pages /Kids [" + kids + "] /Count " + pages.length + " >>";
+      objects[3] = "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>";
+      objects[4] = "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>";
+      objects[5] = "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>";
+      pages.forEach(function (p, pi) {
+        var pageObj = 6 + pi * 2, contentObj = pageObj + 1;
+        objects[pageObj] = "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents " + contentObj + " 0 R >>";
+        var stream = p.join("\n");
+        objects[contentObj] = "<< /Length " + stream.length + " >>\nstream\n" + stream + "\nendstream";
+      });
+      var pdf = "%PDF-1.4\n", offsets = [];
+      for (var n = 1; n < objects.length; n++) {
+        if (!objects[n]) continue;
+        offsets[n] = pdf.length;
+        pdf += n + " 0 obj\n" + objects[n] + "\nendobj\n";
+      }
+      var xrefPos = pdf.length;
+      pdf += "xref\n0 " + objects.length + "\n0000000000 65535 f \n";
+      for (var m = 1; m < objects.length; m++) {
+        var off = String(offsets[m] || 0);
+        while (off.length < 10) off = "0" + off;
+        pdf += off + " 00000 n \n";
+      }
+      pdf += "trailer\n<< /Size " + objects.length + " /Root 1 0 R >>\nstartxref\n" + xrefPos + "\n%%EOF";
+      var bytes = new Uint8Array(pdf.length);
+      for (var bi = 0; bi < pdf.length; bi++) bytes[bi] = pdf.charCodeAt(bi) & 0xFF;
+      return new Blob([bytes], { type: "application/pdf" });
+    }
+    function slugify(s) { return (s || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); }
+    document.getElementById("pdfBtn").addEventListener("click", function () {
+      if (!state.question) return;
+      var blob = buildPdf();
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement("a");
+      a.href = url;
+      var d = new Date();
+      var ymd = d.getFullYear() + String(d.getMonth() + 1).padStart(2, "0") + String(d.getDate()).padStart(2, "0");
+      a.download = "paperwise-" + slugify(state.subject.short) + "-" + ymd + ".pdf";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+    });
+    </script>
+  </body>
+</html>
